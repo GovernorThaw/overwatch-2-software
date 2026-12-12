@@ -1,0 +1,16 @@
+{
+  "build": "m6mc-8a7db5",
+  "stack": [
+    "csharp",
+    "javascript",
+    "ruby"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 719,
+  "rev": "ksnk-197b"
+}
+# zdbdb9
