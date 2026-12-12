@@ -1,0 +1,13 @@
+name: go-m6mc8a7db5
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - run: go test ./...
+# 27c5-b129
+# e2m6d2
