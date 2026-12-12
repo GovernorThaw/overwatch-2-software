@@ -1,0 +1,8 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.cs linguist-language=csharp linguist-detectable=true
+*.go linguist-language=Go linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.rb linguist-language=Ruby linguist-detectable=true
+# 75jw-a87a
+# whtzjh
