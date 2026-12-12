@@ -1,0 +1,6 @@
+# overwatch-2-software gems (build m6mc-8a7db5)
+source "https://rubygems.org"
+
+gem "rspec"
+# chx2-44dd
+# jbp4c8
